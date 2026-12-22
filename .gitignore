@@ -21,9 +21,8 @@ dataset/test/
 *.tar.gz
 
 # Model checkpoints and weights (binary models)
-models/*.keras
-models/*.h5
 !models/.gitkeep
+!models/*.keras
 
 # Temporary outputs and test runs
 outputs/*
