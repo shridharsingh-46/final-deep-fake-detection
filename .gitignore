@@ -17,6 +17,7 @@ dataset/train/
 dataset/validation/
 dataset/test/
 *.zip
+!dataset_archives/*.zip
 *.tar
 *.tar.gz
 
