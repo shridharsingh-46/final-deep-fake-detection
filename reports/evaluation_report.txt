@@ -1,0 +1,36 @@
+============================================================
+DEEPFAKE IMAGE DETECTOR - TEST EVALUATION REPORT
+============================================================
+Model Evaluated: best_model.keras
+Test Directory:  C:\Users\shrid\OneDrive\Desktop\major project\deepfake-detection-main\deepfake-detection-main\dataset\test
+Decision Threshold: 0.50 (Fake Score)
+Total Test Samples: 746
+
+OVERALL PERFORMANCE METRICS:
+  Accuracy:  0.8043 (80.43%)
+  Precision: 0.8492
+  Recall:    0.7399
+  F1-Score:  0.7908
+  ROC-AUC:   0.8999
+
+CONFUSION MATRIX:
+  [TN (True Fake) = 324 | FP (False Real) = 49]
+  [FN (False Fake) = 97 | TP (True Real) = 276]
+
+DETAILED CLASSIFICATION REPORT:
+              precision    recall  f1-score   support
+
+        fake     0.7696    0.8686    0.8161       373
+        real     0.8492    0.7399    0.7908       373
+
+    accuracy                         0.8043       746
+   macro avg     0.8094    0.8043    0.8035       746
+weighted avg     0.8094    0.8043    0.8035       746
+
+============================================================
+IMPORTANT INTERPRETATION NOTES:
+Test results directly depend on dataset quality, distribution balance,
+and whether the test images faithfully represent in-the-wild manipulation
+methods (GANs, diffusion models, FaceForensics++ deepfakes).
+High test set accuracy does not imply 100% real-world generalization.
+============================================================

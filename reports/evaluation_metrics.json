@@ -1,0 +1,16 @@
+{
+    "model_file": "C:\\Users\\shrid\\OneDrive\\Desktop\\major project\\deepfake-detection-main\\deepfake-detection-main\\models\\best_model.keras",
+    "test_samples": 746,
+    "accuracy": 0.8042895442359249,
+    "precision": 0.8492307692307692,
+    "recall": 0.739946380697051,
+    "f1_score": 0.7908309455587392,
+    "roc_auc": 0.8998986552048819,
+    "confusion_matrix": {
+        "true_fakes": 324,
+        "false_reals": 49,
+        "false_fakes": 97,
+        "true_reals": 276
+    },
+    "threshold": 0.5
+}

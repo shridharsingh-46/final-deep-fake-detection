@@ -1,0 +1,30 @@
+{
+  "model_file": "models/best_model.keras",
+  "architecture": "EfficientNetV2B0 (CNN)",
+  "dataset_composition": {
+    "train": {"real": 1750, "fake": 1750},
+    "validation": {"real": 375, "fake": 375},
+    "test_modern_subset": {"nanobanana2_fake": 150, "modernai_fake": 150, "realphoto_real": 300}
+  },
+  "validation_metrics": {
+    "val_accuracy": 0.8427,
+    "val_auc": 0.9305,
+    "val_loss": 0.3347,
+    "val_precision": 0.8303,
+    "val_recall": 0.8613
+  },
+  "modern_test_metrics_threshold_0.50": {
+    "overall_accuracy": 0.8783,
+    "nanobanana2_fake_recall": 0.78,
+    "modernai_fake_recall": 0.96,
+    "realphoto_real_specificity": 0.8867,
+    "avg_ai_score_nanobanana2": 0.765,
+    "avg_ai_score_modernai": 0.933,
+    "avg_real_score_realphoto": 0.834
+  },
+  "held_out_user_images_unseen": {
+    "man_cafe_GEMINI": {"ai_percent": 94.49, "real_percent": 5.51, "no_watermark_ai_percent": 93.03},
+    "woman_forest": {"ai_percent": 89.62, "real_percent": 10.38},
+    "woman_park_GEMINI": {"ai_percent": 10.02, "real_percent": 89.98, "no_watermark_ai_percent": 7.64}
+  }
+}

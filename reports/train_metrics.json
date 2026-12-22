@@ -1,0 +1,9 @@
+{
+    "final_train_loss": 0.309765487909317,
+    "final_train_accuracy": 0.8500000238418579,
+    "final_val_loss": 0.33466771245002747,
+    "final_val_accuracy": 0.8426666855812073,
+    "epochs_trained": 13,
+    "best_model_path": "C:\\Users\\shrid\\OneDrive\\Desktop\\major project\\deepfake-detection-main\\deepfake-detection-main\\models\\best_model.keras",
+    "final_model_path": "C:\\Users\\shrid\\OneDrive\\Desktop\\major project\\deepfake-detection-main\\deepfake-detection-main\\models\\final_model.keras"
+}

@@ -1,0 +1,15 @@
+# Deepfake Image Detection System Requirements
+# Pinning compatible versions for Windows / Linux / macOS
+
+torch>=2.2.0
+transformers>=4.49.0
+safetensors>=0.4.3
+tensorflow>=2.16.0
+keras>=3.0.0
+streamlit>=1.32.0
+pillow>=10.0.0
+numpy>=1.26.0
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+pytest>=8.0.0
